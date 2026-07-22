@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Código para el Futuro | Campaña Educativa</title>
+    <style>
+        /* =========================================
+           VARIABLES CSS (¡Personaliza esto primero!)
+           ========================================= */
+        :root {
+            --color-primario: #2563eb;    /* Azul tecnológico */
+            --color-secundario: #1e40af;  /* Azul oscuro para hover */
+            --color-acento: #f59e0b;      /* Ámbar para botones */
+            --color-fondo: #f8fafc;       /* Blanco roto */
+            --color-texto: #1e293b;       /* Gris pizarra oscuro */
+            --fuente-principal: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        /* Estilos generales y reseteo básico */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: var(--fuente-principal);
+            background-color: var(--color-fondo);
+            color: var(--color-texto);
+            line-height: 1.6;
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--color-primario), var(--color-secundario));
+            color: white;
+            padding: 4rem 2rem;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+            letter-spacing: -0.5px;
+        }
+
+        header p {
+            font-size: 1.2rem;
+            max-width: 600px;
+            margin: 0 auto 2rem auto;
+            opacity: 0.95;
+        }
+
+        /* Botón de Llamada a la Acción (CTA) */
+        .btn-cta {
+            display: inline-block;
+            background-color: var(--color-acento);
+            color: #000;
+            font-weight: bold;
+            padding: 0.8rem 2rem;
+            border-radius: 50px;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+
+        .btn-cta:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.2);
+            background-color: #d97706;
+            color: white;
+        }
+
+        /* Contenedor principal */
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 3rem 1.5rem;
+        }
+
+        /* Sección 1: Sobre la campaña */
+        .seccion {
+            margin-bottom: 4rem;
+        }
+
+        .seccion h2 {
+            font-size: 2rem;
+            color: var(--color-primario);
+            margin-bottom: 1rem;
+            border-bottom: 3px solid var(--color-acento);
+            display: inline-block;
+            padding-bottom: 0.3rem;
+        }
+
+        /* Sección 2: Diseño en dos columnas con Recurso Visual */
+        .grid-dos-columnas {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2.5rem;
+            align-items: center;
+            margin-top: 1.5rem;
+        }
+
+        .recurso-visual img {
+            width: 100%;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Sección 3: Impacto y Datos */
+        .tarjetas-impacto {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+
+        .tarjeta {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            border-left: 5px solid var(--color-primario);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+        }
+
+        /* Pie de página con Enlace Externo */
+        footer {
+            background-color: var(--color-texto);
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 2rem;
+        }
+
+        footer a {
+            color: var(--color-acento);
+            text-decoration: underline;
+        }
+
+        /* Diseño Responsivo para celulares */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2rem; }
+            .grid-dos-columnas { grid-template-columns: 1fr; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO SECTION / TÍTULO -->
+    <header>
+        <h1>Código para el Futuro 🚀</h1>
+        <p>Democratizando la alfabetización digital. Impulsamos la enseñanza de programación y pensamiento computacional en secundarias públicas.</p>
+        <a href="#participa" class="btn-cta">¡Súmate a la Iniciativa!</a>
+    </header>
+
+    <main class="container">
+        
+        <!-- SECCIÓN 1: EL PROBLEMA Y LA PROPUESTA -->
+        <section class="seccion">
+            <h2>¿Por qué alfabetización digital?</h2>
+            <p>En el siglo XXI, saber programar es tan fundamental como saber leer o escribir. Sin embargo, más del 60% de los jóvenes en nuestra región terminan la secundaria sin haber tenido contacto con las ciencias de la computación. Nuestra campaña busca cerrar esta brecha tecnológica dotando a las aulas de herramientas libres, mentores y planes de estudio ágiles.</p>
+        </section>
+
+        <!-- SECCIÓN 2: RECURSO VISUAL Y METODOLOGÍA -->
+        <section class="seccion">
+            <h2>Nuestra Metodología</h2>
+            <div class="grid-dos-columnas">
+                <div>
+                    <p>No se trata solo de escribir líneas de código, sino de aprender a resolver problemas complejos mediante el pensamiento crítico.</p>
+                    <br>
+                    <ul>
+                        <li><strong>Aprendizaje Basado en Proyectos:</strong> Los estudiantes crean aplicaciones que resuelven problemas reales de su comunidad.</li>
+                        <li><strong>Tecnología Abierta:</strong> Uso de herramientas gratuitas y de código abierto.</li>
+                        <li><strong>Inclusión de Género:</strong> Fomentamos activamente la participación de chicas en STEM.</li>
+                    </ul>
+                </div>
+                <!-- RECURSO VISUAL: Imagen de Unsplash (puedes cambiar la URL por una imagen propia en tu carpeta) -->
+                <div class="recurso-visual">
+                    <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=800&q=80" alt="Jóvenes trabajando en equipo con computadoras">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3: IMPACTO ESPERADO Y LLAMADO A LA ACCIÓN -->
+        <section class="seccion" id="participa">
+            <h2>Nuestro Objetivo para el 2026</h2>
+            <div class="tarjetas-impacto">
+                <div class="tarjeta">
+                    <h3>+5,000 Estudiantes</h3>
+                    <p>Capacitados en fundamentos de Python, desarrollo web y lógica computacional.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>150 Escuelas</h3>
+                    <p>Equipadas con nuevo material didáctico y formación para sus docentes.</p>
+                </div>
+                <div class="tarjeta">
+                    <h3>100% Gratuito</h3>
+                    <p>Financiado a través de alianzas estratégicas y voluntariado tecnológico.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER CON ENLACE EXTERNO -->
+    <footer>
+        <p>Proyecto universitario de desarrollo web impulsado por Inteligencia Artificial.</p>
+        <p>Para conocer más sobre la importancia de las ciencias de la computación en la educación, visita <a href="https://code.org/" target="_blank" rel="noopener noreferrer">Code.org (Enlace Externo)</a>.</p>
+    </footer>
+
+</body>
+</html>
